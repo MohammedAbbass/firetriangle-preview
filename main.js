@@ -22,7 +22,6 @@
       'nav.contact': 'Contact',
       'nav.partners': 'Partners',
 
-      'hero.badge': 'Fire safety & suppression solutions',
       'hero.title': 'We stop fire<br>before it <span class="accent">starts</span>',
       'hero.lede': 'We design, install and maintain fire prevention and suppression systems — so your building, and everyone inside it, stays safe.',
       'hero.cta1': 'Explore our services',
@@ -176,7 +175,6 @@
       'nav.contact': 'تواصل معنا',
       'nav.partners': 'شركاؤنا',
 
-      'hero.badge': 'حلول السلامة ومكافحة الحريق',
       'hero.title': 'نُوقف الحريق<br>قبل أن <span class="accent">يبدأ</span>',
       'hero.lede': 'نصمم وننفذ ونصون منظومات الوقاية والإطفاء، لتبقى منشأتك وأرواح من فيها في أمان.',
       'hero.cta1': 'استكشف خدماتنا',
