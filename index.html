@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Triangle — Fire Protection &amp; Alarm Systems, Egypt</title>
+<meta name="description" content="Fire Triangle designs, supplies, installs and maintains fire protection and alarm systems across Egypt. Founded in Alexandria in 2013.">
+<meta name="theme-color" content="#232221">
+<meta property="og:title" content="Fire Triangle — Fire Protection &amp; Alarm Systems">
+<meta property="og:description" content="Fire protection and alarm systems designed, supplied, installed and maintained for the buildings Egypt depends on.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a class="brand" href="#top" aria-label="Fire Triangle — home">
+      <img src="assets/logo.png" width="700" height="648" alt="Fire Triangle" class="brand-mark">
+      <span class="brand-text">
+        <strong>Fire Triangle</strong>
+        <small data-i18n="brand.sub">For Engineering</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#method" data-i18n="nav.method">How we work</a>
+      <a href="#why" data-i18n="nav.why">Why us</a>
+      <a href="#events" data-i18n="nav.events">Events</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Arabic">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.4 2.5 3.7 5.6 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.6-3.7-9s1.3-6.5 3.7-9Z"></path></svg>
+        <span id="langLabel">العربية</span>
+      </button>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#services" data-i18n="nav.services">Services</a>
+    <a href="#method" data-i18n="nav.method">How we work</a>
+    <a href="#why" data-i18n="nav.why">Why us</a>
+    <a href="#events" data-i18n="nav.events">Events</a>
+    <a href="#partners" data-i18n="nav.partners">Partners</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-red" href="mailto:sales@firetriangle.net?subject=Request%20a%20quote"><span data-i18n="common.quote">Request a quote</span><span class="arrow">↗</span></a>
+    <p>Alexandria · Cairo, Egypt</p>
+    <a href="tel:+201068990088" dir="ltr">+20 1068 990 088</a>
+    <a href="mailto:sales@firetriangle.net" dir="ltr">sales@firetriangle.net</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="embers" id="embers" aria-hidden="true"></div>
+
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <p class="pill"><span class="pill-dot"></span><span data-i18n="hero.badge">Fire safety &amp; suppression solutions</span></p>
+      <h1 data-i18n-html="hero.title">We stop fire<br>before it <span class="accent">starts</span></h1>
+      <p class="hero-lede" data-i18n="hero.lede">We design, install and maintain fire prevention and suppression systems — so your building, and everyone inside it, stays safe.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="#services"><span data-i18n="hero.cta1">Explore our services</span><span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#contact"><span data-i18n="hero.cta2">Talk to us</span></a>
+      </div>
+      <p class="hero-meta" data-i18n="hero.meta">Founded 2013 · Alexandria &amp; Cairo</p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="panel-tilt" id="panelTilt">
+        <div class="panel" id="panel" data-state="0" aria-hidden="true">
+          <div class="panel-ceiling"></div>
+          <div class="panel-haze" id="haze"></div>
+          <div class="panel-pipe"></div>
+          <div class="panel-floor"></div>
+
+          <div class="panel-cabinet"></div>
+          <div class="panel-pump">
+            <span class="pump-body"></span>
+            <span class="pump-leg pump-leg-a"></span>
+            <span class="pump-leg pump-leg-b"></span>
+          </div>
+
+          <div class="detector">
+            <span class="detector-body"></span>
+            <span class="detector-led" id="detectorLed"></span>
+            <span class="detector-rings">
+              <i></i><i></i>
+            </span>
+          </div>
+
+          <div class="sprinkler-heads">
+            <span class="head" style="--x:14.6%"></span>
+            <span class="head" style="--x:55%"></span>
+            <span class="head" style="--x:80%"></span>
+          </div>
+
+          <div class="drops" id="drops"></div>
+          <div class="smoke" id="smoke"></div>
+
+          <div class="fire" id="fire">
+            <span class="flame flame-a"></span>
+            <span class="flame flame-b"></span>
+            <span class="flame flame-c"></span>
+            <span class="flame flame-d"></span>
+            <span class="fire-glow"></span>
+          </div>
+
+          <div class="pool" id="pool"></div>
+
+          <div class="panel-hud"><span class="hud-dot"></span><span data-i18n="panel.live">Live system</span></div>
+          <div class="panel-caption"><span data-i18n="panel.caption">Detection · alarm · suppression · safe</span></div>
+        </div>
+      </div>
+
+      <div class="stages" id="stages">
+        <div class="stage" data-stage="0"><span class="stage-num">1</span><span class="stage-label" data-i18n="stage.detect">Detect</span></div>
+        <div class="stage" data-stage="1"><span class="stage-num">2</span><span class="stage-label" data-i18n="stage.alarm">Alarm</span></div>
+        <div class="stage" data-stage="2"><span class="stage-num">3</span><span class="stage-label" data-i18n="stage.suppress">Suppress</span></div>
+        <div class="stage" data-stage="3"><span class="stage-num">4</span><span class="stage-label" data-i18n="stage.safe">Safe</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-strip" aria-hidden="true"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="shell">
+    <div class="about-grid">
+      <div class="about-art reveal" aria-hidden="true">
+        <span class="tri tri-1"></span>
+        <span class="tri tri-2"></span>
+        <span class="tri tri-3"></span>
+        <span class="tri tri-4"><img src="assets/logo.png" alt="" width="700" height="648"></span>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">About us</p>
+        <h2 data-i18n-html="about.title">We protect <span class="accent">people</span><br>before property</h2>
+        <p class="about-text" data-i18n="about.body">Fire Triangle provides fire prevention and suppression services — from risk assessment and system design to installation and planned maintenance. We build every facility a safety system that fits how it operates, and keep it ready at all times.</p>
+      </div>
+    </div>
+
+    <div class="about-cards">
+      <article class="about-card reveal">
+        <span class="card-num" data-i18n="about.card1.num">01</span>
+        <h3 data-i18n="about.card1.title">Vision</h3>
+        <p data-i18n="about.card1.body">Facilities safe from fire — and no incidents.</p>
+      </article>
+      <article class="about-card reveal">
+        <span class="card-num" data-i18n="about.card2.num">02</span>
+        <h3 data-i18n="about.card2.title">Mission</h3>
+        <p data-i18n="about.card2.body">Reliable safety solutions, with support that continues after handover.</p>
+      </article>
+      <article class="about-card reveal">
+        <span class="card-num" data-i18n="about.card3.num">03</span>
+        <h3 data-i18n="about.card3.title">Values</h3>
+        <p data-i18n="about.card3.body">Integrity, precision and full compliance with code.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="shell">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="services.eyebrow">01 — Services</p>
+        <h2 data-i18n-html="services.title">One integrated system<br>from prevention to suppression</h2>
+      </div>
+      <p class="section-note" data-i18n="services.note">Hover any service to see the details.</p>
+    </div>
+
+    <div class="services-row" id="servicesRow">
+      <article class="service service--ink" data-service="0" tabindex="0" role="button" aria-expanded="true">
+        <img class="service-img" src="assets/services/alarm.webp" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service1.num">01</span>
+        <span class="service-vert" data-i18n="service1.short">Detection</span>
+        <div class="service-body">
+          <h3 data-i18n="service1.title">Alarm &amp; detection</h3>
+          <p data-i18n="service1.desc">Smoke and heat detectors, control panels and sounders that alert early and pinpoint the risk.</p>
+        </div>
+      </article>
+      <article class="service service--red" data-service="1" tabindex="0" role="button" aria-expanded="false">
+        <img class="service-img" src="assets/services/networks.webp" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service2.num">02</span>
+        <span class="service-vert" data-i18n="service2.short">Networks</span>
+        <div class="service-body">
+          <h3 data-i18n="service2.title">Firefighting networks</h3>
+          <p data-i18n="service2.desc">Design and installation of sprinkler, hose reel and pump room networks to suit each facility.</p>
+        </div>
+      </article>
+      <article class="service service--yellow" data-service="2" tabindex="0" role="button" aria-expanded="false">
+        <img class="service-img" src="assets/services/extinguishers.webp" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service3.num">03</span>
+        <span class="service-vert" data-i18n="service3.short">Extinguishers</span>
+        <div class="service-body">
+          <h3 data-i18n="service3.title">Fire extinguishers</h3>
+          <p data-i18n="service3.desc">Supply, inspection and refilling of all extinguisher types, with a scheduled maintenance plan.</p>
+        </div>
+      </article>
+      <article class="service service--ink" data-service="3" tabindex="0" role="button" aria-expanded="false">
+        <img class="service-img" src="assets/services/suppression.webp" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service4.num">04</span>
+        <span class="service-vert" data-i18n="service4.short">Suppression</span>
+        <div class="service-body">
+          <h3 data-i18n="service4.title">Special suppression</h3>
+          <p data-i18n="service4.desc">Gas and foam systems for sensitive rooms, server rooms and special storage.</p>
+        </div>
+      </article>
+      <article class="service service--red" data-service="4" tabindex="0" role="button" aria-expanded="false">
+        <img class="service-img" src="assets/services/egress.jpg" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service5.num">05</span>
+        <span class="service-vert" data-i18n="service5.short">Egress</span>
+        <div class="service-body">
+          <h3 data-i18n="service5.title">Emergency egress</h3>
+          <p data-i18n="service5.desc">Illuminated exit signage, emergency lighting and clear evacuation routes.</p>
+        </div>
+      </article>
+      <article class="service service--yellow" data-service="5" tabindex="0" role="button" aria-expanded="false">
+        <img class="service-img" src="assets/services/training.webp" alt="" loading="lazy">
+        <span class="service-shade" aria-hidden="true"></span>
+        <span class="service-num" data-i18n="service6.num">06</span>
+        <span class="service-vert" data-i18n="service6.short">Training</span>
+        <div class="service-body">
+          <h3 data-i18n="service6.title">Consulting &amp; training</h3>
+          <p data-i18n="service6.desc">Risk assessment, evacuation plans and hands-on training for first-response teams.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method" id="method">
+  <div class="shell">
+    <p class="eyebrow" data-i18n="method.eyebrow">02 — How we work</p>
+    <h2 data-i18n="method.title">Four clear stages</h2>
+
+    <div class="method-grid" id="methodGrid">
+      <div class="method-line" aria-hidden="true"><span class="method-spark"></span></div>
+      <article class="step reveal">
+        <span class="step-num" data-i18n="step1.num">1</span>
+        <h3 data-i18n="step1.title">Survey</h3>
+        <p data-i18n="step1.desc">Site visit, risk assessment and review of the drawings.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-num" data-i18n="step2.num">2</span>
+        <h3 data-i18n="step2.title">Design</h3>
+        <p data-i18n="step2.desc">Drawings and specifications that meet Civil Defence requirements.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-num" data-i18n="step3.num">3</span>
+        <h3 data-i18n="step3.title">Install</h3>
+        <p data-i18n="step3.desc">Equipment installation, testing and handover — ready to operate.</p>
+      </article>
+      <article class="step reveal">
+        <span class="step-num" data-i18n="step4.num">4</span>
+        <h3 data-i18n="step4.title">Maintain</h3>
+        <p data-i18n="step4.desc">Planned inspection, repair and upgrades for lasting readiness.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="why-tri" aria-hidden="true"></div>
+  <div class="shell">
+    <p class="eyebrow eyebrow--yellow" data-i18n="why.eyebrow">03 — Why us</p>
+    <h2 data-i18n="why.title">Why Fire Triangle</h2>
+
+    <div class="perks">
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk1.num">01</span>
+        <h3 data-i18n="perk1.title">Specialist team</h3>
+        <p data-i18n="perk1.desc">Engineers and technicians trained in fire prevention and suppression.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk2.num">02</span>
+        <h3 data-i18n="perk2.title">Tailored solutions</h3>
+        <p data-i18n="perk2.desc">Every facility has its own risks, so we design to fit — not to a template.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk3.num">03</span>
+        <h3 data-i18n="perk3.title">Code compliance</h3>
+        <p data-i18n="perk3.desc">Our work meets Civil Defence requirements and adopted standards.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk4.num">04</span>
+        <h3 data-i18n="perk4.title">Reliable equipment</h3>
+        <p data-i18n="perk4.desc">Certified equipment from trusted, tested manufacturers.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk5.num">05</span>
+        <h3 data-i18n="perk5.title">Continuous maintenance</h3>
+        <p data-i18n="perk5.desc">Planned inspection programmes keep the system ready at any moment.</p>
+      </article>
+      <article class="perk reveal">
+        <span class="perk-num" data-i18n="perk6.num">06</span>
+        <h3 data-i18n="perk6.title">Hands-on training</h3>
+        <p data-i18n="perk6.desc">We train your team in first response and safe evacuation.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="shell">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow eyebrow--yellow" data-i18n="events.eyebrow">04 — Events</p>
+        <h2 class="on-dark" data-i18n-html="events.title">Where we show up<br>and meet the industry</h2>
+      </div>
+      <p class="section-note on-dark-muted" data-i18n="events.note">Exhibitions, conferences and safety events Fire Triangle has taken part in.</p>
+    </div>
+
+    <div class="events-grid">
+      <article class="event-card reveal">
+        <a class="event-media" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener">
+          <img src="assets/events/event-2024.webp" alt="Fire Triangle at Egypt Energy — Firex 2024" width="1600" height="1067" loading="lazy">
+          <span class="event-year" data-i18n="event1.year">2024</span>
+        </a>
+        <div class="event-body">
+          <p class="event-meta" data-i18n="event1.meta">Cairo · Egypt Energy</p>
+          <h3 data-i18n="event1.title">Egypt Energy — Firex 2024</h3>
+          <p data-i18n="event1.desc">Our team on the stand at Egypt Energy, presenting pumps, valves and suppression systems.</p>
+          <a class="text-link" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener"><span data-i18n="common.readMore">Read more</span><span class="arrow">↗</span></a>
+        </div>
+      </article>
+
+      <article class="event-card event-card--offset reveal">
+        <a class="event-media" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener">
+          <img src="assets/events/event-2023.webp" alt="Fire Triangle and partner brands at Egypt Energy — Firex 2023" width="1600" height="1067" loading="lazy">
+          <span class="event-year" data-i18n="event2.year">2023</span>
+        </a>
+        <div class="event-body">
+          <p class="event-meta" data-i18n="event2.meta">Cairo · Egypt Energy</p>
+          <h3 data-i18n="event2.title">Egypt Energy — Firex 2023</h3>
+          <p data-i18n="event2.desc">A showcase of our systems and the brands we represent, in the heart of the exhibition.</p>
+          <a class="text-link" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener"><span data-i18n="common.readMore">Read more</span><span class="arrow">↗</span></a>
+        </div>
+      </article>
+
+      <article class="event-card reveal">
+        <a class="event-media" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener">
+          <img src="assets/events/event-2021.webp" alt="Fire Triangle at Egypt Energy — Firex 2021" width="1500" height="1000" loading="lazy">
+          <span class="event-year" data-i18n="event3.year">2021</span>
+        </a>
+        <div class="event-body">
+          <p class="event-meta" data-i18n="event3.meta">Cairo · Egypt Energy</p>
+          <h3 data-i18n="event3.title">Egypt Energy — Firex 2021</h3>
+          <p data-i18n="event3.desc">A look back at our stand and the firefighting equipment we presented.</p>
+          <a class="text-link" href="https://firetriangle.net/whats-new/" target="_blank" rel="noopener"><span data-i18n="common.readMore">Read more</span><span class="arrow">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="shell contact-grid">
+    <div class="contact-copy reveal">
+      <p class="eyebrow eyebrow--yellow" data-i18n="contact.eyebrow">05 — Contact</p>
+      <h2 class="on-dark" data-i18n-html="contact.title">Safety starts<br>with a <span class="accent">conversation</span></h2>
+      <p class="contact-note" data-i18n="contact.note">Tell us about your building, your system or your next project. Our team will come back with a clear next step.</p>
+      <a class="btn btn-red" href="mailto:sales@firetriangle.net?subject=Request%20a%20quote"><span data-i18n="common.quote">Request a quote</span><span class="arrow">↗</span></a>
+    </div>
+
+    <div class="contact-details reveal">
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.phone">Phone</span>
+        <span class="contact-value" dir="ltr"><a href="tel:+2035550609">+20 3 555 0609</a><br><a href="tel:+2035527726">+20 3 552 7726</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.mobile">Mobile / WhatsApp</span>
+        <span class="contact-value" dir="ltr"><a href="https://wa.link/zya3z4" target="_blank" rel="noopener">+20 1068 990 088</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.email">Email</span>
+        <span class="contact-value" dir="ltr"><a href="mailto:sales@firetriangle.net">sales@firetriangle.net</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.office">Head office</span>
+        <span class="contact-value" data-i18n="contact.officeValue">737 El-Gaish St., Mandara,<br>Alexandria, Egypt</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label" data-i18n="contact.branch">Branch</span>
+        <span class="contact-value" data-i18n="contact.branchValue">49 El-Sheikh Ali Abd El-Razik St.,<br>Heliopolis, Cairo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="partners" id="partners">
+  <div class="shell">
+    <div class="partners-head">
+      <div>
+        <p class="eyebrow" data-i18n="partners.eyebrow">Partners &amp; clients</p>
+        <h2 data-i18n="partners.title">Trusted by leading organizations.</h2>
+      </div>
+      <p class="section-note" data-i18n="partners.note">Selected clients, engineering consultants and manufacturers we work with.</p>
+    </div>
+
+    <div class="logo-group">
+      <p class="logo-label" data-i18n="partners.clients">Clients</p>
+      <div class="marquee marquee--clients" data-marquee>
+        <div class="marquee-track" data-marquee-track>
+        <figure class="logo-tile"><img src="assets/partners/clients/amazon.webp" alt="Amazon" width="251" height="112" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/cadbury.webp" alt="Cadbury" width="366" height="164" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/cargill.webp" alt="Cargill" width="259" height="132" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/hassan-allam.webp" alt="Hassan Allam Holding" width="378" height="192" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/juhayna.webp" alt="Juhayna" width="258" height="147" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/nbe.webp" alt="National Bank of Egypt" width="342" height="340" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/petrojet.webp" alt="Petrojet" width="182" height="146" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/clients/cairo-airport.webp" alt="Cairo Airport" width="398" height="176" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="logo-group">
+      <p class="logo-label" data-i18n="partners.consultants">Consultants' approvals</p>
+      <div class="marquee marquee--consultants" data-marquee>
+        <div class="marquee-track" data-marquee-track>
+        <figure class="logo-tile"><img src="assets/partners/consultants/ecg.webp" alt="ECG Engineering Consultants Group" width="224" height="136" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/consultants/shaker.webp" alt="Shaker Consultancy Group" width="282" height="100" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/consultants/ehaf.webp" alt="EHAF Consulting Engineers" width="250" height="91" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/consultants/bce.webp" alt="BCE" width="218" height="111" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/consultants/dar-al-handasah.webp" alt="Dar Al-Handasah" width="405" height="275" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/consultants/pce.webp" alt="PCE" width="320" height="192" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="logo-group logo-group--brands">
+      <p class="logo-label" data-i18n="partners.brands">Brands we represent</p>
+      <div class="marquee marquee--brands" data-marquee>
+        <div class="marquee-track" data-marquee-track>
+        <figure class="logo-tile"><img src="assets/partners/brands/rapidrop.webp" alt="Rapidrop" width="171" height="160" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/brands/waterfall.webp" alt="Waterfall" width="474" height="306" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/brands/mobiak.webp" alt="MOBIAC" width="231" height="85" loading="lazy"></figure>
+        <figure class="logo-tile"><img src="assets/partners/brands/velocity.webp" alt="Velocity" width="286" height="77" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="shell">
+    <div class="footer-cta">
+      <div>
+        <p class="eyebrow eyebrow--yellow" data-i18n="footer.ctaEyebrow">Start a project</p>
+        <h2 data-i18n="footer.ctaTitle">Let's make it safe.</h2>
+      </div>
+      <a class="btn btn-red" href="mailto:sales@firetriangle.net?subject=Request%20a%20quote"><span data-i18n="common.quote">Request a quote</span><span class="arrow">↗</span></a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" aria-label="Fire Triangle — back to top"><img src="assets/logo.png" width="700" height="648" alt="Fire Triangle" loading="lazy"></a>
+        <p data-i18n="footer.about">Fire protection and alarm systems — designed, supplied, installed and maintained.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/firetriangleoffical/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+          <a href="https://linkedin.com/company/fire-triangle" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+          <a href="https://www.youtube.com/@FireTriangleforengineering" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          <a href="https://wa.link/zya3z4" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.company">Company</span>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#method" data-i18n="nav.method">How we work</a>
+        <a href="#why" data-i18n="nav.why">Why us</a>
+        <a href="#events" data-i18n="nav.events">Events</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.solutions">Solutions</span>
+        <a href="#services" data-i18n="service1.title">Alarm &amp; detection</a>
+        <a href="#services" data-i18n="service2.title">Firefighting networks</a>
+        <a href="#services" data-i18n="service4.title">Special suppression</a>
+        <a href="#services" data-i18n="service5.title">Emergency egress</a>
+        <a href="#services" data-i18n="service6.title">Consulting &amp; training</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.contact">Contact</span>
+        <a href="tel:+2035550609" dir="ltr">+20 3 555 0609</a>
+        <a href="tel:+201068990088" dir="ltr">+20 1068 990 088</a>
+        <a href="mailto:sales@firetriangle.net" dir="ltr">sales@firetriangle.net</a>
+        <p class="footer-address" data-i18n="footer.address">737 El-Gaish St., Mandara, Alexandria<br>49 El-Sheikh Ali Abd El-Razik St., Heliopolis, Cairo</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <p data-i18n="footer.rights">© 2026 Fire Triangle for Engineering. All rights reserved.</p>
+        <span data-i18n="footer.location">Alexandria · Cairo, Egypt</span>
+      </div>
+      <a class="elnoor-brand" href="https://elnooronline.net" target="_blank" rel="noopener noreferrer" aria-label="Elnoor Online">
+        <span class="elnoor-made" data-i18n="footer.madeBy">Made with love</span>
+        <span class="heart" aria-hidden="true">♥</span>
+        <img class="elnoor-logo elnoor-logo--en" src="assets/partners/elnoor-en-white.png" alt="Elnoor Online" width="600" height="109" loading="lazy">
+        <img class="elnoor-logo elnoor-logo--ar" src="assets/partners/elnoor-ar-white.png" alt="النور أون لاين" width="600" height="199" loading="lazy">
+      </a>
+      <a class="back-top" href="#top"><span data-i18n="footer.top">Back to top</span> <span>↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
